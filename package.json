@@ -1,7 +1,7 @@
 {
   "name": "@iconscout/react-native-unicons",
   "description": "1,200+ Unicons Line icons by IconScout as React Native components",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "main": "index.js",
   "scripts": {
     "generate": "node ./build/generate.js"
@@ -34,12 +34,15 @@
   "peerDependencies": {
     "react": ">=16.8.0 <20.0.0",
     "react-native": ">=0.57.0-rc.0 <1.0.x",
-    "react-native-svg": "^9.5.3"
+    "react-native-svg": ">=9.5.3"
   },
   "devDependencies": {
     "@iconscout/unicons": "^4.3.0",
     "cheerio": "^1.0.0-rc.3",
     "fs-plus": "^3.1.1",
     "uppercamelcase": "^3.0.0"
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1"
   }
 }
