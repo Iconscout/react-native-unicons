@@ -30,8 +30,7 @@ uniconsConfig.forEach(icon => {
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const ${name} = props => {
-  const { color, size, ...otherProps } = props;
+const ${name} = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -48,11 +47,6 @@ const ${name} = props => {
 ${name}.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-${name}.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default ${name};
