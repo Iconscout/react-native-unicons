@@ -3,9 +3,9 @@
 <a href="https://www.npmjs.com/package/@iconscout/react-native-unicons"><img src="https://img.shields.io/npm/v/@iconscout/react-native-unicons?style=flat-square&color=1a66f0" alt="npm version"></a>
 <a href="https://www.npmjs.com/package/@iconscout/react-native-unicons"><img src="https://img.shields.io/npm/dm/@iconscout/react-native-unicons?style=flat-square" alt="npm downloads per month"></a>
 
-1,200+ [Unicons](https://iconscout.com/unicons/free-line-icons) Line icons as React Native components, designed by [IconScout](https://iconscout.com/unicons). Each icon is a separate file, so you can import only the ones you use.
+1,200+ [Unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons) Line icons as React Native components, designed by [IconScout](https://iconscout.com/unicons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons). Each icon is a separate file, so you can import only the ones you use.
 
-Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons).
+Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons).
 
 ## Install
 
@@ -57,7 +57,7 @@ Other props are passed to the `react-native-svg` `<Svg>` element.
 | [`@iconscout/vue-unicons-solid`](https://github.com/Iconscout/vue-unicons-solid) | Vue 2, Solid |
 | [`@iconscout/vue-unicons-thinline`](https://github.com/Iconscout/vue-unicons-thinline) | Vue 2, Thin Line |
 
-There is also the [Unicons Figma plugin](https://www.figma.com/community/plugin/1334018023334266887), and the [IconScout MCP server](https://iconscout.com/mcp) for AI assistants.
+There is also the [Unicons Figma plugin](https://www.figma.com/community/plugin/1334018023334266887), and the [IconScout MCP server](https://iconscout.com/mcp?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons) for AI assistants.
 
 ## Request an icon
 
