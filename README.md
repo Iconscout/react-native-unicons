@@ -1,66 +1,68 @@
 # React Native Unicons
 
-4,500+ Pixel-perfect vector icons as React Native Components. These icons are designed by [IconScout](https://iconscout.com).
+<a href="https://www.npmjs.com/package/@iconscout/react-native-unicons"><img src="https://img.shields.io/npm/v/@iconscout/react-native-unicons?style=flat-square&color=1a66f0" alt="npm version"></a>
+<a href="https://www.npmjs.com/package/@iconscout/react-native-unicons"><img src="https://img.shields.io/npm/dm/@iconscout/react-native-unicons?style=flat-square" alt="npm downloads per month"></a>
 
-## Prerequisites
-This library uses [react-native-svg](https://github.com/react-native-community/react-native-svg) to render svg icons. Therefore this library needs to be installed & linked into your project to work.
+1,200+ [Unicons](https://iconscout.com/unicons/free-line-icons) Line icons as React Native components, designed by [IconScout](https://iconscout.com/unicons). Each icon is a separate file, so you can import only the ones you use.
 
-You can install it by:
+Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons).
+
+## Install
+
+The icons render with [`react-native-svg`](https://github.com/software-mansion/react-native-svg), so install it too:
+
 ```bash
-npm install --save react-native-svg
-react-native link react-native-svg
+npm install @iconscout/react-native-unicons react-native-svg
 ```
-Facing issues? [Click here](https://github.com/react-native-community/react-native-svg) to link it manually.
 
-## Getting Started
-You can easily install [react-native-unicons](https://iconscout.com/unicons) using npm.
-```bash
-npm install --save @iconscout/react-native-unicons
-```
+On iOS, run `npx pod-install` afterwards. React Native 0.60 and later link `react-native-svg` automatically; with Expo, use `npx expo install react-native-svg`.
+
 ## Usage
-### Use individual icons
-```js
+
+Import one icon by its file name, which keeps your bundle small:
+
+```jsx
 import UilReact from '@iconscout/react-native-unicons/icons/uil-react'
 
-const App = () => {
-  return <UilReact size="140" color="#61DAFB" />
-};
-
-export default App;
-````
-
-You can customize icons as below:
-```html
-<Unicons.UilReact size="140" color="#61DAFB" />
+export const App = () => <UilReact size="32" color="#1a66f0" />
 ```
 
-### Usage as full Package
-```js
-import * as Unicons from '@iconscout/react-native-unicons';
+Or import by name from the package:
 
-const App = () => {
-  return <Unicons.UilReact />
-};
+```jsx
+import { UilReact } from '@iconscout/react-native-unicons'
+```
 
-export default App;
-````
+File names are the icon names with a `uil-` prefix (`uil-react.js`), and component names are the same in PascalCase (`UilReact`).
 
-### More ways
-- [React-unicons](https://github.com/Iconscout/react-unicons)
-- [Vue-unicons](https://github.com/antonreshetov/vue-unicons) by [Anton Reshetov](https://github.com/antonreshetov)
-- [Vector SVGs](https://iconscout.com/unicons)
-- [Icon Font](https://github.com/Iconscout/unicons)
+### Props
 
-## Contributing
-We will be happy to have community support for Unicons. Feel free to fork and create pull requests. We have given a small roadmap above so that you can help us build these features.
+| Prop | Default | |
+|---|---|---|
+| `size` | `24` | Width and height, in pixels |
+| `color` | `'currentColor'` | Fill colour |
 
-### Request icons
-Can't find the icon you are looking for? No worries, we will design it for you. And we'll be happy to design them in upcoming weeks.
+Other props are passed to the `react-native-svg` `<Svg>` element.
 
-[Request Icon](mailto:support@iconscout.com)
+## Other Unicons packages
+
+| Package | For |
+|---|---|
+| [`@iconscout/unicons`](https://github.com/Iconscout/unicons) | Every style: web font, SVG modules, React and Vue 3 `UniIcon`, TypeScript types |
+| [`@iconscout/react-unicons`](https://github.com/Iconscout/react-unicons) | React, Line |
+| [`@iconscout/react-unicons-solid`](https://github.com/Iconscout/react-unicons-solid) | React, Solid |
+| [`@iconscout/react-unicons-thinline`](https://github.com/Iconscout/react-unicons-thinline) | React, Thin Line |
+| [`@iconscout/react-unicons-monochrome`](https://github.com/Iconscout/react-unicons-monochrome) | React, Monochrome |
+| [`@iconscout/vue-unicons`](https://github.com/Iconscout/vue-unicons) | Vue 2, Line |
+| [`@iconscout/vue-unicons-solid`](https://github.com/Iconscout/vue-unicons-solid) | Vue 2, Solid |
+| [`@iconscout/vue-unicons-thinline`](https://github.com/Iconscout/vue-unicons-thinline) | Vue 2, Thin Line |
+
+There is also the [Unicons Figma plugin](https://www.figma.com/community/plugin/1334018023334266887), and the [IconScout MCP server](https://iconscout.com/mcp) for AI assistants.
+
+## Request an icon
+
+Missing an icon? [Open an issue in the Unicons repo](https://github.com/Iconscout/unicons/issues/new?title=Icon%20request%3A%20) with its name and what it should show.
 
 ## License
-Unicons are Open Source icons and licensed under [IconScout Simple License](https://iconscout.com/licenses#simple_license). You're free to use these icons in your personal and commercial project. We would love to see the attribution in your app's **about** screen, but it's not mandatory.
-```html
-React Native Unicons by <a href="https://iconscout.com/">IconScout</a>
-```
+
+Unicons are free for personal and commercial use under the [IconScout Simple License](LICENSE). Attribution is appreciated but not required.
