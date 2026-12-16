@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilCommentChartLine = props => {
-  const { color, size, ...otherProps } = props;
+const UilCommentChartLine = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilCommentChartLine = props => {
 UilCommentChartLine.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilCommentChartLine.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilCommentChartLine;

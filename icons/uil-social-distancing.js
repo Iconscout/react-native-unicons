@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilSocialDistancing = props => {
-  const { color, size, ...otherProps } = props;
+const UilSocialDistancing = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilSocialDistancing = props => {
 UilSocialDistancing.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilSocialDistancing.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilSocialDistancing;

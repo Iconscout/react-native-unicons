@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilArrowGrowth = props => {
-  const { color, size, ...otherProps } = props;
+const UilStatistics = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -17,14 +16,9 @@ const UilArrowGrowth = props => {
   );
 };
 
-UilArrowGrowth.propTypes = {
+UilStatistics.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
 };
 
-UilArrowGrowth.defaultProps = {
-  color: "currentColor",
-  size: "24"
-};
-
-export default UilArrowGrowth;
+export default UilStatistics;

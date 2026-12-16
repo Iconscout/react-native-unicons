@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilMoneyBillStack = props => {
-  const { color, size, ...otherProps } = props;
+const UilMoneyBillStack = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilMoneyBillStack = props => {
 UilMoneyBillStack.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilMoneyBillStack.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilMoneyBillStack;

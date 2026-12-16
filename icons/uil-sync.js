@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilSync = props => {
-  const { color, size, ...otherProps } = props;
+const UilSync = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilSync = props => {
 UilSync.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilSync.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilSync;

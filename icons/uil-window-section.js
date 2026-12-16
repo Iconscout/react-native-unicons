@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilWindowSection = props => {
-  const { color, size, ...otherProps } = props;
+const UilWindowSection = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilWindowSection = props => {
 UilWindowSection.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilWindowSection.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilWindowSection;

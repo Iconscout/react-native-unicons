@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilTwitterAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilTwitterAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilTwitterAlt = props => {
 UilTwitterAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilTwitterAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilTwitterAlt;

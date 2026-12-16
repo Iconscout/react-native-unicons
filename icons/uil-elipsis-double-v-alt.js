@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilElipsisDoubleVAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilElipsisDoubleVAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilElipsisDoubleVAlt = props => {
 UilElipsisDoubleVAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilElipsisDoubleVAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilElipsisDoubleVAlt;

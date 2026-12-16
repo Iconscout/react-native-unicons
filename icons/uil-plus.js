@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilPlus = props => {
-  const { color, size, ...otherProps } = props;
+const UilPlus = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilPlus = props => {
 UilPlus.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilPlus.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilPlus;

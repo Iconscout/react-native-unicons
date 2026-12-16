@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilFastMailAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilFastMailAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilFastMailAlt = props => {
 UilFastMailAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilFastMailAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilFastMailAlt;

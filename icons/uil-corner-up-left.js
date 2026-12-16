@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilCornerUpLeft = props => {
-  const { color, size, ...otherProps } = props;
+const UilCornerUpLeft = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilCornerUpLeft = props => {
 UilCornerUpLeft.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilCornerUpLeft.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilCornerUpLeft;

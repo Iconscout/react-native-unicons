@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilExclude = props => {
-  const { color, size, ...otherProps } = props;
+const UilExclude = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilExclude = props => {
 UilExclude.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilExclude.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilExclude;

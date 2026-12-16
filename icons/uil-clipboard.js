@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilClipboard = props => {
-  const { color, size, ...otherProps } = props;
+const UilClipboard = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilClipboard = props => {
 UilClipboard.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilClipboard.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilClipboard;

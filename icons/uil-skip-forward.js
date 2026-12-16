@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilSkipForward = props => {
-  const { color, size, ...otherProps } = props;
+const UilSkipForward = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilSkipForward = props => {
 UilSkipForward.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilSkipForward.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilSkipForward;
