@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilPagerduty = props => {
-  const { color, size, ...otherProps } = props;
+const UilPagerduty = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilPagerduty = props => {
 UilPagerduty.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilPagerduty.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilPagerduty;

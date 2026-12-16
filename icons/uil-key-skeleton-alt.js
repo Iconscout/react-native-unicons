@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilKeySkeletonAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilKeySkeletonAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilKeySkeletonAlt = props => {
 UilKeySkeletonAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilKeySkeletonAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilKeySkeletonAlt;

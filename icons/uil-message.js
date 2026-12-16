@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilMessage = props => {
-  const { color, size, ...otherProps } = props;
+const UilMessage = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilMessage = props => {
 UilMessage.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilMessage.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilMessage;

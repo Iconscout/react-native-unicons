@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilExpandLeft = props => {
-  const { color, size, ...otherProps } = props;
+const UilExpandLeft = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilExpandLeft = props => {
 UilExpandLeft.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilExpandLeft.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilExpandLeft;

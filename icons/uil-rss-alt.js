@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilRssAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilRssAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilRssAlt = props => {
 UilRssAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilRssAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilRssAlt;

@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilSignInAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilSignInAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilSignInAlt = props => {
 UilSignInAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilSignInAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilSignInAlt;

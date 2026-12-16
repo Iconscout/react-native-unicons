@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilGoogleDriveAlt = props => {
-  const { color, size, ...otherProps } = props;
+const UilGoogleDriveAlt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilGoogleDriveAlt = props => {
 UilGoogleDriveAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilGoogleDriveAlt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilGoogleDriveAlt;

@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilHtml5Alt = props => {
-  const { color, size, ...otherProps } = props;
+const UilHtml5Alt = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilHtml5Alt = props => {
 UilHtml5Alt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilHtml5Alt.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilHtml5Alt;

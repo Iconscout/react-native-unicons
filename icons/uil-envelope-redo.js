@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilEnvelopeRedo = props => {
-  const { color, size, ...otherProps } = props;
+const UilEnvelopeRedo = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilEnvelopeRedo = props => {
 UilEnvelopeRedo.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilEnvelopeRedo.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilEnvelopeRedo;

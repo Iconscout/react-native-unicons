@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilWhatsapp = props => {
-  const { color, size, ...otherProps } = props;
+const UilWhatsapp = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilWhatsapp = props => {
 UilWhatsapp.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilWhatsapp.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilWhatsapp;

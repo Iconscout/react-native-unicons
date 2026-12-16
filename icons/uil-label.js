@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilLabel = props => {
-  const { color, size, ...otherProps } = props;
+const UilLabel = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilLabel = props => {
 UilLabel.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilLabel.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilLabel;

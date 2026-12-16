@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilOctagon = props => {
-  const { color, size, ...otherProps } = props;
+const UilOctagon = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilOctagon = props => {
 UilOctagon.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilOctagon.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilOctagon;

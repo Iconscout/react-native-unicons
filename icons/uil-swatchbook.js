@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilSwatchbook = props => {
-  const { color, size, ...otherProps } = props;
+const UilSwatchbook = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilSwatchbook = props => {
 UilSwatchbook.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilSwatchbook.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilSwatchbook;

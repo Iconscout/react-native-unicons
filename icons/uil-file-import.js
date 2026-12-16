@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilFileImport = props => {
-  const { color, size, ...otherProps } = props;
+const UilFileImport = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilFileImport = props => {
 UilFileImport.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilFileImport.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilFileImport;

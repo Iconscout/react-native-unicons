@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilRotate360 = props => {
-  const { color, size, ...otherProps } = props;
+const UilRotate360 = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilRotate360 = props => {
 UilRotate360.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilRotate360.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilRotate360;

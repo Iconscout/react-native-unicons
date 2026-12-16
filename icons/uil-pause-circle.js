@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilPauseCircle = props => {
-  const { color, size, ...otherProps } = props;
+const UilPauseCircle = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilPauseCircle = props => {
 UilPauseCircle.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilPauseCircle.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilPauseCircle;

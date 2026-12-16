@@ -2,8 +2,7 @@ import React from "react";
 import Svg, { Path } from "react-native-svg";
 import PropTypes from "prop-types";
 
-const UilServerConnection = props => {
-  const { color, size, ...otherProps } = props;
+const UilServerConnection = ({ color = "currentColor", size = "24", ...otherProps }) => {
   return (
     <Svg
       width={size}
@@ -20,11 +19,6 @@ const UilServerConnection = props => {
 UilServerConnection.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number])
-};
-
-UilServerConnection.defaultProps = {
-  color: "currentColor",
-  size: "24"
 };
 
 export default UilServerConnection;
