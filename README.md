@@ -5,7 +5,7 @@
 
 1,200+ [Unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons) Line icons as React Native components, designed by [IconScout](https://iconscout.com/unicons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons). Each icon is a separate file, so you can import only the ones you use.
 
-Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons).
+Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=react-native-unicons). For setup guides and examples, read the [Unicons for React Native docs](https://docs.iconscout.com/docs/unicons/react-native).
 
 ## Install
 
